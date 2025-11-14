@@ -70,7 +70,7 @@ export const AppProvider = ({ children }) => {
     };
 
     setUserHistory(prev => [completedBet, ...prev]);
-    setActiveBet(null);
+    setActiveBet(completedBet);
 
     if (isWin) {
       setUser(prev => ({
